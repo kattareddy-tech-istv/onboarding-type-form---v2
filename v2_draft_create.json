@@ -1,0 +1,943 @@
+{
+  "type": "quiz",
+  "title": "DRAFT V2 - Inside Success TV - Mini OB Form (do not send to cast)",
+  "workspace": {
+    "href": "https://api.typeform.com/workspaces/rq7Bru"
+  },
+  "theme": {
+    "href": "https://api.typeform.com/themes/EXOWYE1r"
+  },
+  "settings": {
+    "language": "en",
+    "progress_bar": "proportion",
+    "meta": {
+      "allow_indexing": false
+    },
+    "hide_navigation": false,
+    "is_public": true,
+    "is_trial": false,
+    "show_progress_bar": true,
+    "show_typeform_branding": false,
+    "are_uploads_public": false,
+    "show_time_to_complete": true,
+    "show_number_of_submissions": false,
+    "show_cookie_consent": false,
+    "show_question_number": true,
+    "hide_required_indicator": false,
+    "show_key_hint_on_choices": true,
+    "autosave_progress": true,
+    "free_form_navigation": true,
+    "use_lead_qualification": false,
+    "pro_subdomain_enabled": false,
+    "google_tag_manager": "GTM-PXMTCRV8",
+    "enrichment_in_renderer": {
+      "toggle": true,
+      "active": true
+    },
+    "email_consent_notifications_config": {
+      "send_email_copy": true
+    },
+    "auto_translate": true,
+    "partial_responses_to_all_integrations": false,
+    "webmcp_enabled": false,
+    "webmcp_submit_hitl_enabled": true
+  },
+  "thankyou_screens": [
+    {
+      "ref": "23d22d89-3aab-451e-bd6d-93d0c7752659",
+      "title": "Thank you for completing your\n Inside Success Onboarding Form!",
+      "type": "thankyou_screen",
+      "properties": {
+        "show_button": false,
+        "share_icons": false,
+        "button_mode": "default_redirect",
+        "button_text": "again",
+        "description": "Please book your shoot date\nhttps://go.oncehub.com/inside-success"
+      }
+    },
+    {
+      "ref": "default_tys",
+      "title": "All done! Thanks for your time.",
+      "type": "thankyou_screen",
+      "properties": {
+        "show_button": false,
+        "share_icons": false
+      }
+    }
+  ],
+  "hidden": [
+    "fbclid",
+    "gclid",
+    "wbraid",
+    "gbraid",
+    "ttclid",
+    "li_fat_id"
+  ],
+  "variables": {
+    "enr_company_address_city": "",
+    "enr_company_address_country": "",
+    "enr_company_address_postal_code": "",
+    "enr_company_address_region": "",
+    "enr_company_address_street": "",
+    "enr_company_annual_revenue": 0,
+    "enr_company_description": "",
+    "enr_company_domain": "",
+    "enr_company_employee_count": 0,
+    "enr_company_founded_year": "",
+    "enr_company_industry": "",
+    "enr_company_job_department": "",
+    "enr_company_linkedin_url": "",
+    "enr_company_logo_url": "",
+    "enr_company_name": "",
+    "enr_company_public_or_private": "",
+    "enr_person_address_city": "",
+    "enr_person_address_country": "",
+    "enr_person_address_region": "",
+    "enr_person_age": 0,
+    "enr_person_annual_household_income": 0,
+    "enr_person_bio": "",
+    "enr_person_education_degree": "",
+    "enr_person_education_name": "",
+    "enr_person_education_year": "",
+    "enr_person_facebook_url": "",
+    "enr_person_gender": "",
+    "enr_person_has_children": "",
+    "enr_person_image_url": "",
+    "enr_person_job_title": "",
+    "enr_person_linkedin_url": "",
+    "enr_person_marital_status": "",
+    "enr_person_name": "",
+    "enr_person_phone_number": "",
+    "enr_person_x_url": "",
+    "enrich_age": 0,
+    "enrich_age_range": "",
+    "enrich_avatar": "",
+    "enrich_bio": "",
+    "enrich_city": "",
+    "enrich_company_continent": "",
+    "enrich_company_country": "",
+    "enrich_company_description_list": "",
+    "enrich_company_employee_count": 0,
+    "enrich_company_employee_range": "",
+    "enrich_company_naics_codes": "",
+    "enrich_company_name": "",
+    "enrich_company_phone": "",
+    "enrich_company_primary_industry": "",
+    "enrich_company_ranking": "",
+    "enrich_company_revenue": "",
+    "enrich_company_revenue_numeric": 0,
+    "enrich_company_revenue_range": "",
+    "enrich_company_sic_codes": "",
+    "enrich_company_type": "",
+    "enrich_country": "",
+    "enrich_dwelling_type": "",
+    "enrich_education_degree": "",
+    "enrich_first_name": "",
+    "enrich_gender": "",
+    "enrich_household_income_estimate": "",
+    "enrich_job_function": "",
+    "enrich_job_title": "",
+    "enrich_language": "",
+    "enrich_last_name": "",
+    "enrich_linkedin_url": "",
+    "enrich_marital_status": "",
+    "enrich_net_worth_range": "",
+    "enrich_number_of_children": "",
+    "enrich_owner_or_renter": "",
+    "enrich_phone": "",
+    "enrich_photo_url": "",
+    "enrich_presence_of_children": "",
+    "enrich_region_code": "",
+    "enrich_twitter_url": "",
+    "enrich_website": ""
+  },
+  "logic": [
+    {
+      "type": "field",
+      "ref": "40539d3a-6511-4379-b020-c46182b39ca8",
+      "actions": [
+        {
+          "action": "jump",
+          "details": {
+            "to": {
+              "type": "field",
+              "value": "1e30a0c6-8d12-4c62-a378-09d946a9c57f"
+            }
+          },
+          "condition": {
+            "op": "answered",
+            "vars": [
+              {
+                "type": "field",
+                "value": "40539d3a-6511-4379-b020-c46182b39ca8"
+              },
+              {
+                "type": "constant",
+                "value": true
+              }
+            ]
+          }
+        },
+        {
+          "action": "jump",
+          "details": {
+            "to": {
+              "type": "field",
+              "value": "29f821a0-6093-4408-88b7-32a7f0991c69"
+            }
+          },
+          "condition": {
+            "op": "always",
+            "vars": []
+          }
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "title": "Personal Information",
+      "ref": "0a829c4f-57ad-4c68-991b-6a63900cd858",
+      "properties": {
+        "description": "*WARNING: *If you start the form and need to finish later, return using the same browser and device.\nMake sure cookie blockers or privacy settings are not enabled, as they may prevent your progress from saving.\nAs a backup, you can copy your answers into a Google Doc or Word document as you go.",
+        "fields": [
+          {
+            "title": "*First Name*",
+            "ref": "adeddf51-11fa-4855-b5b4-b1cc78116952",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "*Last Name*",
+            "ref": "e4e6570d-a3c4-4fa0-93e4-ed2ae503bd33",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "*Name as you want it to appear on TV, *if different from your legal name. If more than one person is cast on the show, enter: (Full TV Name, Full TV Name).",
+            "ref": "cef4a0df-a87a-4366-94f1-b9f7e790cce7",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "What pronouns do you use?",
+            "ref": "b395e00e-4834-4d55-b831-e189c104509e",
+            "properties": {
+              "randomize": false,
+              "allow_multiple_selection": false,
+              "allow_other_choice": false,
+              "none_of_the_above": false,
+              "vertical_alignment": true,
+              "choices": [
+                {
+                  "ref": "ad590ffd-edaf-4ca6-874a-0d9629ee04a6",
+                  "label": "He/Him"
+                },
+                {
+                  "ref": "0f4c88ae-6172-45ed-9cdc-f3562061fc4e",
+                  "label": "She/Her"
+                },
+                {
+                  "ref": "77559ecb-204d-491d-9267-e9d128f53ab3",
+                  "label": "They/Them"
+                }
+              ]
+            },
+            "validations": {
+              "required": false
+            },
+            "type": "multiple_choice"
+          },
+          {
+            "title": "Name Accuracy Confirmation",
+            "ref": "9cca8ecd-d72a-4793-8e81-b0e8c2c582e6",
+            "properties": {
+              "choices": [
+                {
+                  "ref": "6a9cee24-e942-4215-8b9f-856c05c54e34",
+                  "label": "By checking this box, I confirm that my legal first name, legal last name, and television/display name provided above are accurate and spelled exactly as I want them to appear. I understand that once submitted, changes or edits to the television episode or related assets will not be made due to incorrect, misspelled, or inaccurate name information provided by me."
+                }
+              ]
+            },
+            "validations": {
+              "required": true
+            },
+            "type": "checkbox"
+          },
+          {
+            "title": "*Phone Number* (Best number for production-related contact) (e.g. 305-123-4567)",
+            "ref": "54326097-53c3-4da6-8717-36e641d53617",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "*Email* (Best email for production-related contact)",
+            "ref": "250f68ad-e0a8-4e64-89a6-42280746a7a2",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "*Secondary email *(Optional backup email for production-related contact)",
+            "ref": "e45e9d00-f41b-4c70-b8d4-9f834258fe9c",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "email"
+          },
+          {
+            "title": "*Company Name* (If you operate under your own name, enter your name here.)",
+            "ref": "dc787bbe-872d-47bd-b698-7ac0aaabc77f",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "*Your Primary Website URL*",
+            "ref": "00ba5501-9737-43c6-97c3-eebd4244fb25",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          }
+        ]
+      },
+      "type": "inline_group"
+    },
+    {
+      "title": "*Date of Birth*",
+      "ref": "88bc9485-22cb-4c73-af7b-e4c8b2c2d419",
+      "properties": {
+        "separator": "/",
+        "structure": "MMDDYYYY"
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "date"
+    },
+    {
+      "title": "Which social media platforms do you actively post on (or plan to post on)?",
+      "ref": "social_active_platforms",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": true,
+        "allow_other_choice": true,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "social_active_platforms_1",
+            "label": "Instagram"
+          },
+          {
+            "ref": "social_active_platforms_2",
+            "label": "LinkedIn"
+          },
+          {
+            "ref": "social_active_platforms_3",
+            "label": "Facebook"
+          },
+          {
+            "ref": "social_active_platforms_4",
+            "label": "TikTok"
+          },
+          {
+            "ref": "social_active_platforms_5",
+            "label": "YouTube / Shorts"
+          },
+          {
+            "ref": "social_active_platforms_6",
+            "label": "X (Twitter)"
+          },
+          {
+            "ref": "social_active_platforms_7",
+            "label": "None — not actively posting anywhere yet"
+          }
+        ],
+        "description": "Select all that apply — skip accounts you rarely use or only browse."
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "Social Media Links ",
+      "ref": "359527f0-9837-4a6c-b297-d934dd1feb0a",
+      "properties": {
+        "description": "_Please share the links to all your existing social media profiles that you would like traffic directed to._",
+        "fields": [
+          {
+            "title": "Instagram",
+            "ref": "61a5f68e-6ffc-433e-bcbe-012e50592a59",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "Facebook",
+            "ref": "f1c43a40-133c-445e-92d2-0b388636d08c",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "LinkedIn",
+            "ref": "d9ad4618-09da-4a80-aca7-646a54c3fa8e",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "TikTok",
+            "ref": "fa1fb33c-e119-41a0-8c9a-01c2dedd0b1d",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "X / Twitter",
+            "ref": "c6706fda-2cf4-49fa-8a59-4867d53d7e44",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "YouTube",
+            "ref": "social_link_youtube",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "title": "Others",
+            "ref": "61c8c766-1c66-44c0-99f3-ca3a3aa88cc5",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          }
+        ]
+      },
+      "type": "inline_group"
+    },
+    {
+      "title": "What Show Did You Cast For?",
+      "ref": "6ef6bdf3-dce3-46a7-b392-d500082444dd",
+      "properties": {
+        "description": "*Important:* _*If you don't remember, please refer to your welcome email. *__(please check your spam folder as well)_",
+        "randomize": false,
+        "allow_multiple_selection": true,
+        "allow_other_choice": true,
+        "none_of_the_above": false,
+        "vertical_alignment": false,
+        "choices": [
+          {
+            "ref": "e9d94e54-4d2a-4e94-ae0f-76b98abcdec6",
+            "label": "Legacy Maker"
+          },
+          {
+            "ref": "4024d867-844e-484f-b023-b4ab86013f54",
+            "label": "Women In Power"
+          },
+          {
+            "ref": "eecea6b1-a792-4e8a-88bd-2e3e0ea52ced",
+            "label": "Operation CEO"
+          },
+          {
+            "ref": "6050918e-d74f-4368-baa5-24740ec3b1f5",
+            "label": "DJ Next Level CEO"
+          },
+          {
+            "ref": "a6ca52ef-f61b-4e6a-90b1-a68b264487c3",
+            "label": "DJ Built For More"
+          },
+          {
+            "ref": "5eae899e-1185-4770-bf3d-0650f732b5b2",
+            "label": "America's Top Lawyers"
+          },
+          {
+            "ref": "50bcbe92-c993-4f98-8337-4278772cd634",
+            "label": "America's Best Doctors"
+          },
+          {
+            "ref": "83e5fd8a-c5db-4aa2-bf0d-535610819df3",
+            "label": "Mompreneurs"
+          },
+          {
+            "ref": "f64ad119-bf37-43d6-90af-acc0df97e21c",
+            "label": "America's Top Trainers"
+          },
+          {
+            "ref": "6cb19f8d-dc72-4404-be48-00a4a54872a4",
+            "label": "Kingdom Creators"
+          },
+          {
+            "ref": "94d9143e-c15f-427a-8be5-ba897f3ef9c6",
+            "label": "America's Best Builders"
+          },
+          {
+            "ref": "c6e32696-e274-493d-b92f-4b2cb82a67b7",
+            "label": "America's Top Coaches"
+          },
+          {
+            "ref": "2d417623-fa69-4744-81d0-6fbb238020d0",
+            "label": "Couple's Empire"
+          },
+          {
+            "ref": "3647dcfe-13dc-485f-bdda-413e7f6f91ac",
+            "label": "Life Changers"
+          },
+          {
+            "ref": "7805871c-6d5f-4077-a8b3-91a3f5fdc7d6",
+            "label": "America's Top Agents"
+          },
+          {
+            "ref": "63a8284e-1442-4907-96fd-b0cc775a6480",
+            "label": "Love Experts"
+          },
+          {
+            "ref": "e0c52ee8-748b-4414-abb7-df21e6da7c9a",
+            "label": "Project Beauty"
+          },
+          {
+            "ref": "ab34ac03-f3d2-4a4e-b4e4-deca39827e1d",
+            "label": "Mindset Masters"
+          },
+          {
+            "ref": "d2c21553-7a25-4854-b63d-ac7427291b72",
+            "label": "America's Top Contractors"
+          },
+          {
+            "ref": "d54e82ad-dd68-4132-ab09-9719d1d1541a",
+            "label": "America's Top Business Owners"
+          },
+          {
+            "ref": "3385f1fd-3bc5-43f8-8aa5-4769ee693000",
+            "label": "Blue Collar America"
+          },
+          {
+            "ref": "885b6c4e-f73f-486c-bb44-4ded757754a3",
+            "label": "America's Authors"
+          },
+          {
+            "ref": "ad514a6e-c1fa-4914-a48a-cf3bc8a9f7b9",
+            "label": "Beyond Success"
+          },
+          {
+            "ref": "c228d536-e32a-4ded-a9ac-4765c942e089",
+            "label": "Made in America"
+          },
+          {
+            "ref": "859f91bf-641e-437c-bb4d-06e589b7781a",
+            "label": "Clean & Thriving"
+          }
+        ]
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "In a short phrase, what’s your industry + specialty?",
+      "ref": "9f925ae8-cd08-4c73-98df-3e095354fd3d",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "*Note: *Please be as thorough and detailed as possible. This information helps us better understand your story, shape your production plan, and craft a stronger film and episode experience around your journey.\n\nWhat is the most impressive result, transformation, or achievement you’ve created in your business or life that other people can learn from? \n\nPlease include specific numbers, milestones, timelines, or outcomes, if possible, so that we can craft outcomes for your episode. ",
+      "ref": "d0596bb9-fb98-4e68-b4cb-69f1089081ce",
+      "properties": {
+        "description": "For example, \"How to Buy AirBB With Zero $ Down\". \"How I Sold 22,000 T Shirts on Etsy\", \"The 7 Minute Morning Meditation To Achieve Any Goal"
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "What specific problem do people usually come to you for help solving, and what result are they hoping to achieve?",
+      "ref": "13639cf8-ddcd-4a0c-81a9-e5f37e068e6e",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "What do you believe, teach, or do differently than most people in your industry that makes your approach unique and you are \"known for\"?",
+      "ref": "1a7a6a25-e580-46b6-bd18-670fc5a833f2",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "Please list any takeaways for your EPISODE that people will LEARN when watching.",
+      "ref": "2fce8c0d-85be-4593-aa75-8e604da04f1b",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "Quick Social Content Preferences",
+      "ref": "social_section_intro",
+      "properties": {
+        "description": "These quick questions help our team tailor any social clips, graphics, or promotional content we create from your shoot so it fits your style (about 1 minute).",
+        "button_text": "Continue",
+        "hide_marks": true
+      },
+      "type": "statement"
+    },
+    {
+      "title": "For your social media content, how much of the focus should be on you personally vs. your business?",
+      "ref": "social_brand_focus",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": false,
+        "allow_other_choice": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "social_brand_focus_1",
+            "label": "Personal Brand Primary — Lead primarily with me, my story, and my perspective, with my business in a supporting role."
+          },
+          {
+            "ref": "social_brand_focus_2",
+            "label": "Balanced Blend — Equal spotlight on me as the face/voice and on what my business does."
+          },
+          {
+            "ref": "social_brand_focus_3",
+            "label": "Business Primary — Keep me as the voice/spokesperson, with the main spotlight on my company and what we do."
+          }
+        ]
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "Which 1–2 styles feel most like your natural personality on camera?",
+      "ref": "social_voice_flavor",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": true,
+        "allow_other_choice": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "social_voice_flavor_1",
+            "label": "Calm & Authoritative — Composed, steady, grounded presence"
+          },
+          {
+            "ref": "social_voice_flavor_2",
+            "label": "Warm & Relatable — Friendly, empathetic, encouraging energy"
+          },
+          {
+            "ref": "social_voice_flavor_3",
+            "label": "Practical & No-Fluff — Clear, down-to-earth, cuts straight to the point"
+          },
+          {
+            "ref": "social_voice_flavor_4",
+            "label": "Lighthearted & Witty — Dry humor, clever, easygoing playfulness"
+          },
+          {
+            "ref": "social_voice_flavor_5",
+            "label": "Expressive & Quirky — Animated, unconventional, big personality, unapologetically different"
+          },
+          {
+            "ref": "social_voice_flavor_6",
+            "label": "Driven & Motivational — Upbeat, inspiring, high-conviction energy"
+          }
+        ]
+      },
+      "validations": {
+        "required": true,
+        "min_selection": 1,
+        "max_selection": 2
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "When we turn what you share on camera into social clips and posts, how bold or attention-grabbing are you comfortable with us making the headlines and hooks?",
+      "ref": "social_editorial_boldness",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": false,
+        "allow_other_choice": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "social_editorial_boldness_1",
+            "label": "Measured & Straightforward — Clear, grounded framing focused on helpful insights and real stories, without edgy or provocative hooks."
+          },
+          {
+            "ref": "social_editorial_boldness_2",
+            "label": "Direct & Opinionated — A clear, confident point of view that isn't afraid to take a stand or push back on conventional thinking."
+          },
+          {
+            "ref": "social_editorial_boldness_3",
+            "label": "Bold & Unapologetic — Punchy, attention-grabbing framing with strong, high-conviction takes meant to stand out and spark conversation."
+          }
+        ],
+        "description": "Everything stays within Inside Success TV brand standards — this simply tells us how far we can sharpen the framing."
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "For your social media content, how much direct promotion (like inviting people to message you, book a call, or visit your website) are you comfortable with?",
+      "ref": "social_cta_comfort",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": false,
+        "allow_other_choice": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "social_cta_comfort_1",
+            "label": "Story & Insights Only (Minimal/No Pitch) — Focus almost entirely on story, perspective, and expertise; let people reach out on their own."
+          },
+          {
+            "ref": "social_cta_comfort_2",
+            "label": "Balanced (Mostly Insights + Light Invites) — Lead with story and insights, with occasional soft invites to connect or learn more."
+          },
+          {
+            "ref": "social_cta_comfort_3",
+            "label": "Action-Oriented (Regular Invites) — Regularly include clear invites (messages, consultations, offers, or website visits) alongside story and insights."
+          }
+        ],
+        "description": "Social content naturally blends story and insights — this tells us how often to include direct invites to work with you."
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "What pacing feel do you generally prefer for short video clips?",
+      "ref": "social_clip_pacing",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": false,
+        "allow_other_choice": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "social_clip_pacing_1",
+            "label": "Calm & Unhurried — Relaxed, steady pacing, minimal captions, room for points to land"
+          },
+          {
+            "ref": "social_clip_pacing_2",
+            "label": "Balanced — Moderate pacing, clean captions, steady momentum"
+          },
+          {
+            "ref": "social_clip_pacing_3",
+            "label": "Fast & Punchy — Quick cuts, bolder captions, faster-moving openings"
+          }
+        ]
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "Optional: Name 1–2 people or brands whose social media style you like (and a few words on why, if you'd like).",
+      "ref": "social_creator_inspiration",
+      "properties": {
+        "description": "Just a directional reference to give our team a feel for the style you gravitate toward — we'll still keep everything authentic to you. (e.g., \"Sara Blakely — warm and funny,\" \"Dr. Peter Attia — calm and credible,\" \"Alex Hormozi — direct teaching.\")"
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "short_text"
+    },
+    {
+      "title": "Optional: What do you NOT want your social media content to look, sound, or feel like?",
+      "ref": "social_style_avoid",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "short_text"
+    },
+    {
+      "title": "Every cast member gets an official thumbnail and poster design for their episode. We want it to represent you perfectly.\n\nWhat color scheme would you like for your design? Feel free to use color codes or simply name the colors.",
+      "ref": "5b030a2a-0cd5-42bd-b347-9961ba4c6389",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "short_text"
+    },
+    {
+      "title": "What visual look and feel do you want for your episode thumbnail, poster, and social graphics?",
+      "ref": "06743df9-947c-4d49-bd83-54762367d1e4",
+      "properties": {
+        "description": "Guides fonts, layouts, and visual mood (separate from how you speak on camera).",
+        "randomize": false,
+        "allow_multiple_selection": true,
+        "allow_other_choice": false,
+        "none_of_the_above": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "visual_style_1",
+            "label": "Clean & Modern Minimalist — crisp layouts, uncluttered, contemporary"
+          },
+          {
+            "ref": "visual_style_2",
+            "label": "Executive & Refined — polished, authoritative, editorial / high-end feel"
+          },
+          {
+            "ref": "visual_style_3",
+            "label": "Warm & Approachable — inviting, organic, human, light feel"
+          },
+          {
+            "ref": "visual_style_4",
+            "label": "Bold & High-Impact — strong typography, high contrast, vibrant and eye-catching"
+          },
+          {
+            "ref": "visual_style_5",
+            "label": "Creative & Expressive — artistic, distinctive, non-corporate"
+          },
+          {
+            "ref": "visual_style_6",
+            "label": "Rugged & Grounded — earthy, textured, hands-on, authentic"
+          }
+        ]
+      },
+      "validations": {
+        "required": true,
+        "min_selection": 1,
+        "max_selection": 2
+      },
+      "type": "multiple_choice"
+    },
+    {
+      "title": "Please provide one headshot photo. This will be used to create all assets: Cast Bio, Episode Poster, Thumbnail, and Press Release.",
+      "ref": "40539d3a-6511-4379-b020-c46182b39ca8",
+      "properties": {
+        "description": "Note: If you're unable to upload your photo here, you can upload it to Google Drive and share the link in the next question instead."
+      },
+      "integrations": [
+        {
+          "installation_id": "2b380694-f622-4e61-92af-49ae4159a56d"
+        }
+      ],
+      "validations": {
+        "required": true
+      },
+      "type": "file_upload"
+    },
+    {
+      "title": "Provide 1 headshot photo for your cast bio, social post & PR article. ",
+      "ref": "29f821a0-6093-4408-88b7-32a7f0991c69",
+      "properties": {
+        "description": "\n_*IMPORTANT: Please upload the image to a Google Drive and share the link below (Please make sure to set drive access to: Anyone with the link)*_\n\n_- If you choose not to provide a photo now, we will publish these without a profile picture (don’t worry it’ll still look good). Please note - this cannot be updated after once submitted._"
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "What email do you want any responses to your press release to be directed to?",
+      "ref": "1e30a0c6-8d12-4c62-a378-09d946a9c57f",
+      "properties": {},
+      "validations": {
+        "required": false
+      },
+      "type": "email"
+    },
+    {
+      "title": "Please provide a copy and paste bio that will be used in your PR article and bio page. This should be 1-2 paragraphs max. This cannot be edited in future.",
+      "ref": "ceb08613-826a-4db8-86f1-704b924f30f2",
+      "properties": {
+        "description": "_This cannot be provided later (Please do not provide External Links, please copy-paste the text here)_"
+      },
+      "validations": {
+        "required": true
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "Please provide a link you want to add to the Call To Action (CTA) at the bottom of your cast-page (PR Article - Bio Page).",
+      "ref": "33c44927-5a82-46de-b3aa-92b7e6309953",
+      "properties": {
+        "description": "_This is generally either your website or your best social media link._"
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "long_text"
+    },
+    {
+      "title": "*Filming in Miami *_(mandatory)_\n\nHave you booked your trip to Miami? Please do it now and schedule your day to film. If you can't do it now, please save this link and don't lose it. We will not be able to chase you up and assume that after this form, you have either booked your trip to Miami or saved the link and will self-book when you are ready.\n\n_*[https://go.oncehub.com/inside-success](https://go.oncehub.com/inside-success)*_",
+      "ref": "c3382bf5-3840-491a-b2ef-ba40cce3f093",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": false,
+        "allow_other_choice": false,
+        "none_of_the_above": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "ref": "5d6b64a1-db90-4ebf-85fb-87c0b2451772",
+            "label": "Yes - I have booked my studio trip to Miami"
+          },
+          {
+            "ref": "c02b440a-95e1-4b99-af72-c77fde996fc7",
+            "label": "No - I have not yet booked my trip to Miami but I have saved the link and understand it's my responsibility to book at any point and will book that trip asap"
+          }
+        ]
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "multiple_choice"
+    }
+  ]
+}

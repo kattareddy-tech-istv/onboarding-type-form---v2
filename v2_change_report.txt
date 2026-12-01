@@ -1,0 +1,26 @@
+Source form: Fs6tcBfy  "ACTIVE - Inside Success TV  - Mini OB Form - 19 Dec 2025"
+Fields in V1: 34   Fields in V2: 43
+Kept refs: 33   Identical to V1: 25   Changed: 8   Added: 10   Removed: 1
+Jump logic (headshot -> PR email): identical to V1
+
+CHANGED  Q10 Company Name: optional -> required, helper added in the title
+CHANGED  Q13 group description: '(list n/a if not applicable)' removed
+CHANGED  Instagram link: required -> optional
+CHANGED  Facebook link: required -> optional
+CHANGED  LinkedIn link: required -> optional
+CHANGED  TikTok link: required -> optional
+CHANGED  X / Twitter link: required -> optional
+ADDED    social_link_youtube (YouTube link, optional) before 'Others'
+ADDED    S1 social_active_platforms, after Date of Birth and before Social Media Links
+ADDED    social_section_intro
+ADDED    social_brand_focus
+ADDED    social_voice_flavor
+ADDED    social_editorial_boldness
+ADDED    social_cta_comfort
+ADDED    social_clip_pacing
+ADDED    social_creator_inspiration
+ADDED    social_style_avoid
+REMOVED  social_reel_interview_direction (id eLMFZi0jq4nL), replaced by S4
+CHANGED  Q27: new question text, 6 styles, select 1-2, optional -> required (same ref)
+
+New refs: social_active_platforms, social_link_youtube, social_section_intro, social_brand_focus, social_voice_flavor, social_editorial_boldness, social_cta_comfort, social_clip_pacing, social_creator_inspiration, social_style_avoid
